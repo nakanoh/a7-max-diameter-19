@@ -1,0 +1,48 @@
+version: "v0.4"
+project:
+  name: "Undirected Cayley diameters of the alternating group A7"
+  authors: ["Hirofumi Nakano"]
+  responsible_maintainers: ["Hirofumi Nakano"]
+  license: "Apache-2.0"
+  repository: "https://github.com/nakanoh/a7-max-diameter-19"
+  description: >-
+    This project studies the maximum undirected Cayley diameter of A7 and
+    the generating subsets of diameter at least 17. Supports identify
+    inverse pairs and discard the identity. Equivalence uses simultaneous
+    conjugation of these supports by S7.
+repository:
+  role: "substantive-development"
+  url: "https://github.com/nakanoh/a7-max-diameter-19"
+classification:
+  arxiv: ["math.GR", "math.CO"]
+  msc2020: ["20B30", "05C12"]
+sources:
+  - title: "Babai–Seress Conjectures on the Diameter of Finite Groups"
+    authors: ["The Formal Conjectures Authors"]
+    type: "formalization"
+    relationship: "background"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean"
+    location: "FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean"
+    revision: "d3dbc6f0a6e87ee69238d653b045db30ca5a6c63"
+    license: "Apache-2.0"
+    note: "The definitions of cayleyGraph and groupDiam specify the undirected convention."
+  - title: "Maximum diameter of A7 and all generating subsets of diameter at least 17"
+    id: "FC-scout-batch18a-wiki4th-20261229.zip"
+    type: "mathematical manuscript and computational certificate"
+    relationship: "adapts"
+    location: "accepted/DiameterSimpleFiniteGroups/proof.md and certificate.json"
+    note: "The manuscript supplies the numerical targets and eleven explicit representatives."
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4, Lake, Python and C++"
+  notes: "The author supplied the statement, proof material, and verification requirements. AI agents assisted with implementation and checking."
+status:
+  scope: >-
+    Only the group A7 with undirected edges is in scope. There is no
+    claim about the general Babai conjecture, graph isomorphism classes,
+    other degrees, or priority.
+review:
+  status: "self-assessed"
+  notes: "No independent human review is claimed."

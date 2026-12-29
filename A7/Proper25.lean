@@ -1,0 +1,142 @@
+module
+
+public import A7.Prune
+public import A7.LData000
+public import A7.LData002
+public import A7.LData004
+public import A7.LData007
+public import A7.LData012
+public import A7.LData014
+public import A7.LData019
+public import A7.LData024
+public import A7.MoreData
+
+@[expose] public section
+
+namespace A7
+
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+
+theorem prop_3_1299 : Block [lp3, lp1299] 0x9008009000000000000000000000000000000000000000000000000000000000000000000000000000000000009001009000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000090090000000009000000000000000000000000000000000000000000000000000000000000000000000000000090090000000000 ∧ Absent [lp3, lp1299] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6ff6ff6fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6ff6ff6fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6ff6fffffffff6ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6ff6fffffffff6 :=
+  proper_check (ls := [ls3, ls1299]) (d := 6) (j := 1)
+    (lowCons ls3_ok (lowCons ls1299_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16 : Block [lp16] 0x200100000000 ∧ Absent [lp16] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffedffefffefffe :=
+  proper_check (ls := [ls16]) (d := 2) (j := 1)
+    (lowCons ls16_ok lowNil)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_17 : Block [lp16, lp17] 0xffeffeffffcfffe ∧ Absent [lp16, lp17] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000 :=
+  proper_check (ls := [ls16, ls17]) (d := 6) (j := 60)
+    (lowCons ls16_ok (lowCons ls17_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_17_104 : Block [lp16, lp17, lp104] 0xfffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffefffffffffffffeffeffffcfffe ∧ Absent [lp16, lp17, lp104] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls17, ls104]) (d := 5) (j := 360)
+    (lowCons ls16_ok (lowCons ls17_ok (lowCons ls104_ok lowNil)))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_17_401 : Block [lp16, lp17, lp401] 0xfdffdffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000ffeffeffffcfffe ∧ Absent [lp16, lp17, lp401] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000 :=
+  proper_check (ls := [ls16, ls17, ls401]) (d := 5) (j := 60)
+    (lowCons ls16_ok (lowCons ls17_ok (lowCons ls401_ok lowNil)))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_18 : Block [lp16, lp18] 0xffefffffbfafffe ∧ Absent [lp16, lp18] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000 :=
+  proper_check (ls := [ls16, ls18]) (d := 6) (j := 60)
+    (lowCons ls16_ok (lowCons ls18_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_18_74 : Block [lp16, lp18, lp74] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdfffffffffffbfffffefffffbfafffe ∧ Absent [lp16, lp18, lp74] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls18, ls74]) (d := 6) (j := 360)
+    (lowCons ls16_ok (lowCons ls18_ok (lowCons ls74_ok lowNil)))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_18_104 : Block [lp16, lp18, lp104] 0xfffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffefffffffffffffefffffbfafffe ∧ Absent [lp16, lp18, lp104] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls18, ls104]) (d := 6) (j := 360)
+    (lowCons ls16_ok (lowCons ls18_ok (lowCons ls104_ok lowNil)))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_18_382 : Block [lp16, lp18, lp382] 0xfffffdfffbfffff000000000000000000000000000000000000000000000000000000000000000000000000000ffefffffbfafffe ∧ Absent [lp16, lp18, lp382] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000 :=
+  proper_check (ls := [ls16, ls18, ls382]) (d := 5) (j := 60)
+    (lowCons ls16_ok (lowCons ls18_ok (lowCons ls382_ok lowNil)))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_64 : Block [lp16, lp64] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdefffefffffffefffe ∧ Absent [lp16, lp64] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls64]) (d := 9) (j := 360)
+    (lowCons ls16_ok (lowCons ls64_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_65 : Block [lp16, lp65] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff9fffefffffffefffe ∧ Absent [lp16, lp65] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls65]) (d := 9) (j := 360)
+    (lowCons ls16_ok (lowCons ls65_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_68 : Block [lp16, lp68] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6ffffefffffffefffe ∧ Absent [lp16, lp68] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls68]) (d := 9) (j := 360)
+    (lowCons ls16_ok (lowCons ls68_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_73 : Block [lp16, lp73] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbfffffffffffdfffffefffffffefffe ∧ Absent [lp16, lp73] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls73]) (d := 10) (j := 360)
+    (lowCons ls16_ok (lowCons ls73_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_74 : Block [lp16, lp74] 0x101108280084402084014210060440060022402440060440808801101020101108280080402800280108004800 ∧ Absent [lp16, lp74] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefeef7d7ff7bbfdf7bfebdeff9fbbff9ffddbfdbbff9fbbf7f77feefefddefeef7d7ff7bbfd7fed7fef7feb7fe :=
+  proper_check (ls := [ls16, ls74]) (d := 8) (j := 1)
+    (lowCons ls16_ok (lowCons ls74_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_75 : Block [lp16, lp75] 0xffffffffffffffffffffffffffffffffffffffffffffeffffffffffffffffffffffffff7fffffefffffffefffe ∧ Absent [lp16, lp75] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls75]) (d := 9) (j := 360)
+    (lowCons ls16_ok (lowCons ls75_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_76 : Block [lp16, lp76] 0xfffffffffffffffffffffffffffffeffffffffffffffffffffffffffffffffffffffffeffffffefffffffefffe ∧ Absent [lp16, lp76] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls76]) (d := 9) (j := 360)
+    (lowCons ls16_ok (lowCons ls76_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_77 : Block [lp16, lp77] 0xffffffffffffffefffffffffffffffffffffffffffffffffffffffffffffffffffffffdffffffefffffffefffe ∧ Absent [lp16, lp77] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls77]) (d := 10) (j := 360)
+    (lowCons ls16_ok (lowCons ls77_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_78 : Block [lp16, lp78] 0xffffffffffffffffffffffffffffffffffffffffffffdfffffffffffffffffffffffffbffffffefffffffefffe ∧ Absent [lp16, lp78] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls78]) (d := 6) (j := 360)
+    (lowCons ls16_ok (lowCons ls78_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_79 : Block [lp16, lp79] 0x101108280084400084014210060440060022402440060440808801101022101108280004402800280108004800 ∧ Absent [lp16, lp79] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefeef7d7ff7bbfdf7bfebdeff9fbbff9ffddbfdbbff9fbbf7f77feefefddefeef7d7ff7bbfd7fed7fef7feb7fe :=
+  proper_check (ls := [ls16, ls79]) (d := 6) (j := 1)
+    (lowCons ls16_ok (lowCons ls79_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_80 : Block [lp16, lp80] 0xfffffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffffffefffffffefffffffefffe ∧ Absent [lp16, lp80] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls80]) (d := 9) (j := 360)
+    (lowCons ls16_ok (lowCons ls80_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_81 : Block [lp16, lp81] 0xffffffffffffffffffffffffffffffffffffffffffffbffffffffffffffffffffffffdfffffffefffffffefffe ∧ Absent [lp16, lp81] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls81]) (d := 7) (j := 360)
+    (lowCons ls16_ok (lowCons ls81_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_83 : Block [lp16, lp83] 0xffffffffffffffbffffffffffffffffffffffffffffffffffffffffffffffffffffff7fffffffefffffffefffe ∧ Absent [lp16, lp83] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls83]) (d := 11) (j := 360)
+    (lowCons ls16_ok (lowCons ls83_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_86 : Block [lp16, lp86] 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffdffffffffffbffffffffefffffffefffe ∧ Absent [lp16, lp86] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls86]) (d := 8) (j := 360)
+    (lowCons ls16_ok (lowCons ls86_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem prop_16_90 : Block [lp16, lp90] 0xffffffffffffffffffffffffffffffffffffffffffdffffffffffffffffffffffffbfffffffffefffffffefffe ∧ Absent [lp16, lp90] 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 :=
+  proper_check (ls := [ls16, ls90]) (d := 10) (j := 360)
+    (lowCons ls16_ok (lowCons ls90_ok lowNil))
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+end A7

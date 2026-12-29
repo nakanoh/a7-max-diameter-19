@@ -1,0 +1,76 @@
+name: Verify
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - name: Check out the pinned commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Load the Bubblewrap AppArmor profile
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y bubblewrap apparmor apparmor-profiles python3-yaml
+          sudo apparmor_parser -r /usr/share/apparmor/extra-profiles/bwrap-userns-restrict
+          bwrap --version
+          bwrap --unshare-all --ro-bind / / -- /usr/bin/true
+
+      - name: Verify checksums and tracked file coverage
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          diff -u <(git ls-files | grep -vx SHA256SUMS | LC_ALL=C sort) \
+            <(cut -c67- SHA256SUMS | LC_ALL=C sort)
+
+      - name: Check YAML metadata, license, and Lean sources
+        run: /usr/bin/python3 scripts/metadata.py
+
+      - name: Install the pinned Lean toolchain
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "false"
+
+      - name: Build the proof with warnings as errors
+        run: |
+          set -euo pipefail
+          ulimit -s 262144
+          lean --version
+          lake --wfail build
+
+      - name: Replay the proof with leanchecker
+        run: |
+          set -euo pipefail
+          ulimit -s 262144
+          lake env python3 scripts/replay.py leanchecker
+
+      - name: Print the theorem dependencies
+        run: |
+          set -euo pipefail
+          ulimit -s 262144
+          printf '%s\n' 'module' 'import Solution' '#print axioms A7.result' | lake env lean --stdin
+
+      - name: Compare the statement and proof with Bubblewrap
+        env:
+          COMPARATOR_BWRAP: /usr/bin/bwrap
+        run: |
+          set -euo pipefail
+          ulimit -s 262144
+          lake comparator

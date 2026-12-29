@@ -1,0 +1,120 @@
+module
+
+public import A7.Deny4
+public import A7.Transfer
+
+@[expose] public section
+
+namespace A7
+
+set_option maxRecDepth 16000
+set_option maxHeartbeats 0
+
+
+theorem ban_3_20_200 : Ban [lp3, lp20, lp200] :=
+  close prop_3_20_200.2 filter_3_20_200 (by decide +kernel)
+
+theorem ban_3_20_207 : Ban [lp3, lp20, lp207] :=
+  close prop_3_20_207.2 filter_3_20_207 (by decide +kernel)
+
+theorem ban_3_20_215 : Ban [lp3, lp20, lp215] :=
+  close prop_3_20_215.2 filter_3_20_215 (by decide +kernel)
+
+theorem ban_3_20_365 : Ban [lp3, lp20, lp365] :=
+  close prop_3_20_365.2 filter_3_20_365 (by decide +kernel)
+
+theorem ban_3_20_376 : Ban [lp3, lp20, lp376] :=
+  close prop_3_20_376.2 filter_3_20_376 (by decide +kernel)
+
+theorem ban_3_60_158 : Ban [lp3, lp60, lp158] :=
+  close prop_3_60_158.2 filter_3_60_158 (by decide +kernel)
+
+theorem ban_3_60_161 : Ban [lp3, lp60, lp161] :=
+  close prop_3_60_161.2 filter_3_60_161 (by decide +kernel)
+
+theorem ban_3_60_166 : Ban [lp3, lp60, lp166] :=
+  close prop_3_60_166.2 filter_3_60_166 (by decide +kernel)
+
+theorem part_3_60_361_100 : Block [lp3, lp60, lp361] 0x80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003000000000000003000000000000000000000000000000000000000000000000000000000000000000000000005000000000000005000000000000000000000000000000000000000000000000000000000000000000000000006000000000000006 :=
+  chunk _ [
+    patch 1 2 1754760 1754760 ban_1_3_60_361,
+    patch 61 61 1156008 584472 ban_3_12_63_1888,
+    patch 62 62 926632 580888 ban_3_12_63_1903,
+    patch 360 360 1155630 60186 ban_3_12_63_1879,
+    patch 362 362 668206 55706 ban_3_12_144_1903,
+    patch 420 720 856492 560483 ban_1_12_61_372,
+    patch 422 721 1754760 1754760 ban_3_60_361_422,
+    patch 780 780 1741026 1741859 ban_3_12_283_360,
+    patch 781 781 450723 1216691 ban_3_12_283_2492,
+    patch 1710 1710 377902 51954 ban_3_8_144_2008,
+    patch 2071 2071 668206 55706 ban_3_8_144_1903] _ (by decide +kernel) (by decide +kernel)
+
+theorem ban_3_60_361 : Ban [lp3, lp60, lp361] :=
+  close prop_3_60_361.2 (filter_3_60_361.join part_3_60_361_100) (by decide +kernel)
+
+theorem ban_3_60_372 : Ban [lp3, lp60, lp372] :=
+  close prop_3_60_372.2 filter_3_60_372 (by decide +kernel)
+
+theorem part_3_60_421_100 : Block [lp3, lp60, lp421] 0x3000000000000003000000000000000000000000000000000000000000000000000000000000000000000000005000000000000005000000000000000000000000000000000000000000000000000000000000000000000000006000000000000006 :=
+  chunk _ [
+    patch 1 2 1754760 1754760 ban_1_3_60_421,
+    patch 61 61 1156008 584472 ban_3_12_63_1891,
+    patch 62 62 926576 351512 ban_3_12_63_1891,
+    patch 360 360 1741082 1745443 ban_3_12_271_360,
+    patch 362 362 1525384 1525384 ban_3_60_361_422,
+    patch 420 720 856492 560483 ban_1_12_73_372,
+    patch 422 721 1754760 1754760 ban_3_60_421_422,
+    patch 780 780 1511650 1512483 ban_3_12_271_360,
+    patch 781 781 1754704 1754704 ban_3_60_361_422] _ (by decide +kernel) (by decide +kernel)
+
+theorem ban_3_60_421 : Ban [lp3, lp60, lp421] :=
+  close prop_3_60_421.2 (filter_3_60_421.join part_3_60_421_100) (by decide +kernel)
+
+theorem ban_3_60_619 : Ban [lp3, lp60, lp619] :=
+  close prop_3_60_619.2 filter_3_60_619 (by decide +kernel)
+
+theorem part_3_60_1888_100 : Block [lp3, lp60, lp1888] 0x10010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000 :=
+  chunk _ [
+    patch 12 12 1754760 1754760 ban_3_12_60_1888,
+    patch 787 787 661318 87969 ban_3_8_144_1903,
+    patch 1177 1177 658126 120204 ban_3_8_144_1903,
+    patch 1876 2236 1750084 1738961 ban_1_12_61_360,
+    patch 2248 2248 662403 643489 ban_3_12_283_2263] _ (by decide +kernel) (by decide +kernel)
+
+theorem ban_3_60_1888 : Ban [lp3, lp60, lp1888] :=
+  close prop_3_60_1888.2 (filter_3_60_1888.join part_3_60_1888_100) (by decide +kernel)
+
+theorem ban_3_61_73 : Ban [lp3, lp61, lp73] :=
+  close prop_3_61_73.2 filter_3_61_73 (by decide +kernel)
+
+theorem ban_3_61_83 : Ban [lp3, lp61, lp83] :=
+  close prop_3_61_83.2 filter_3_61_83 (by decide +kernel)
+
+theorem ban_3_61_90 : Ban [lp3, lp61, lp90] :=
+  close prop_3_61_90.2 filter_3_61_90 (by decide +kernel)
+
+theorem ban_3_61_95 : Ban [lp3, lp61, lp95] :=
+  close prop_3_61_95.2 filter_3_61_95 (by decide +kernel)
+
+theorem ban_3_61_147 : Ban [lp3, lp61, lp147] :=
+  close prop_3_61_147.2 filter_3_61_147 (by decide +kernel)
+
+theorem ban_3_61_152 : Ban [lp3, lp61, lp152] :=
+  close prop_3_61_152.2 filter_3_61_152 (by decide +kernel)
+
+theorem ban_3_61_155 : Ban [lp3, lp61, lp155] :=
+  close prop_3_61_155.2 filter_3_61_155 (by decide +kernel)
+
+theorem ban_3_61_161 : Ban [lp3, lp61, lp161] :=
+  close prop_3_61_161.2 filter_3_61_161 (by decide +kernel)
+
+theorem ban_3_61_162 : Ban [lp3, lp61, lp162] :=
+  close prop_3_61_162.2 filter_3_61_162 (by decide +kernel)
+
+theorem ban_3_61_165 : Ban [lp3, lp61, lp165] :=
+  close prop_3_61_165.2 filter_3_61_165 (by decide +kernel)
+
+theorem ban_3_61_166 : Ban [lp3, lp61, lp166] :=
+  close prop_3_61_166.2 filter_3_61_166 (by decide +kernel)
+
+end A7
