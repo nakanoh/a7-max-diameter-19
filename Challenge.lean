@@ -77,6 +77,8 @@ def perm7 (a b c d u v w : Pt) : P := fun i =>
   | 5 => v
   | _ => w
 
+-- Match the first literal in A7.Moves so Lean shares the same generated proof of NeZero 7.
+def p0123564 : P := perm7 0 1 2 3 5 6 4
 def p0124365 : P := perm7 0 1 2 4 3 6 5
 def p0132546 : P := perm7 0 1 3 2 5 4 6
 def p0213546 : P := perm7 0 2 1 3 5 4 6
